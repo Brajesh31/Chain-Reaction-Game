@@ -187,3 +187,5 @@ Undo/replay, AI opponents, online rooms, an authoritative server and persisted m
 The root [LICENSE](LICENSE) is limited to documentation-scope material. It does not automatically grant rights to pre-existing application code or third-party content. Review [asset attribution](ASSET_ATTRIBUTION.md) and source provenance before redistribution.
 
 <p align="center"><strong>💥 Make a move. Trigger a chain. Own the board.</strong></p>
+
+Last updated: 2026-11-23 20:53 UTC
